@@ -49,7 +49,7 @@ export default function App() {
       {/* Header */}
       <header className="glass-panel border-b border-gray-100 py-4 px-6 md:px-12 flex items-center justify-between sticky top-0 z-40">
         <div onClick={() => setActiveTab('CRAWL')} className="flex items-center gap-1.5 cursor-pointer select-none">
-          <span className="text-primary font-black text-2xl tracking-widest italic">TRIO</span>
+          <span className="text-primary font-black text-2xl tracking-widest italic">TRIO FOOD CRAWL</span>
           <span className="w-2 h-2 rounded-full bg-tertiary animate-pulse" />
         </div>
         <nav className="hidden md:flex items-center gap-8">
@@ -106,7 +106,7 @@ export default function App() {
 
       <footer className="bg-white border-t border-gray-100 py-12 px-6 text-center space-y-4 pb-40">
         <div className="flex justify-center items-center gap-1.5 text-primary font-black tracking-widest italic text-xl select-none">
-          <span>TRIO</span><span className="w-1.5 h-1.5 rounded-full bg-tertiary" />
+          <span>TRIO FOOD CRAWL</span><span className="w-1.5 h-1.5 rounded-full bg-tertiary" />
         </div>
         <p className="text-[10px] font-extrabold text-gray-400 uppercase tracking-widest">BUILT FOR SUDARSHAN • KEERTHANA • SRAVANI • JULY 2–5, 2026</p>
         <div className="flex justify-center items-center gap-2">
